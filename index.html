@@ -51,6 +51,10 @@
   .hero-photo img{position:relative;display:block;max-height:440px;width:auto;max-width:100%;-webkit-mask-image:linear-gradient(to bottom,#000 70%,transparent 100%),linear-gradient(to right,transparent 0,#000 9%,#000 91%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to bottom,#000 70%,transparent 100%),linear-gradient(to right,transparent 0,#000 9%,#000 91%,transparent 100%);mask-composite:intersect}
 
   /* recognize */
+  .ok{display:grid;gap:12px;margin-top:6px}
+  @media(min-width:640px){.ok{grid-template-columns:1fr 1fr}}
+  .ok div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px 16px 52px;position:relative;font-size:16.5px}
+  .ok div:before{content:"\2713";position:absolute;left:16px;top:50%;transform:translateY(-50%);width:26px;height:26px;border-radius:50%;background:rgba(79,227,193,.14);color:var(--mint);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:15px}
   .chips{display:grid;gap:12px}
   @media(min-width:640px){.chips{grid-template-columns:1fr 1fr}}
   .chip{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px 16px 52px;position:relative;font-size:16.5px}
@@ -176,6 +180,23 @@
   </div>
 </section>
 
+<section>
+  <div class="wrap">
+    <h2>Почему мы начинаем с распаковки</h2>
+    <p class="sub">Нейросеть умеет писать сообщения, посты и вести диалоги с клиентами. Но если она ничего не знает о тебе, она пишет «для эксперта вообще», и люди это чувствуют.</p>
+    <p class="sub">Распаковка решает это. Ты рассказываешь о себе, своём деле и клиентах, а нейросеть собирает из этого базу знаний. На ней потом стоит всё остальное: позиционирование, агент в переписке, контент.</p>
+    <p class="sub">Себя со стороны видно плохо. То, что для тебя «просто обычный день», для клиента может быть главной ценностью. Поэтому расспрашивает тебя ИИ: он не торопит, не устаёт и спокойно переспрашивает «а почему?», пока не достанет главное. Чем честнее и подробнее ты отвечаешь, тем точнее получается результат.</p>
+    <p style="font-weight:700;font-size:18px;margin:26px 0 12px">Что у тебя будет после этапа</p>
+    <div class="ok">
+      <div>База знаний о тебе, твоём продукте и клиентах</div>
+      <div>Понимание, за что люди выбирают именно тебя, и как сказать об этом уверенно</div>
+      <div>Формулировки болей клиентов их собственными словами</div>
+      <div>Фундамент для всего остального: агент, посты, позиционирование</div>
+    </div>
+    <p class="sub" style="margin:22px 0 0">Если у тебя уже есть обученный ассистент в ChatGPT или Claude, он заполнит структуру за несколько минут. Если начинаешь с нуля, просто отвечаешь на вопросы нейросети голосом, в удобное тебе время.</p>
+  </div>
+</section>
+
 <section class="alt">
   <div class="wrap">
     <h2>Как мы идём</h2>
@@ -201,7 +222,7 @@
     <p class="sub">Восемь этапов, и на каждом ты получаешь конкретный результат. Пока ты проходишь распаковку, мы параллельно готовим техническую часть.</p>
     <div class="road">
       <div class="phase">Основа</div>
-      <div class="step"><b>Распаковка</b><span>Рассказываешь про себя, продукт и клиентов, и ИИ начинает тебя понимать. Это база для всех текстов, диалогов и контента.</span></div>
+      <div class="step"><b>Распаковка</b><span>Рассказываешь про себя, продукт и клиентов, и ИИ собирает из этого базу знаний. На ней стоит всё остальное.</span></div>
       <div class="step"><b>Позиционирование</b><span>Находим, о чём ты и для кого, чтобы выбирали именно тебя. Получаешь тему, на которую есть спрос, и свой язык общения с клиентом.</span></div>
       <div class="step"><b>Упаковка</b><span>Делаем так, чтобы тебе доверяли с первого сообщения: бренд, канал, соцсети и лид-магнит, с которого удобно начинать разговор.</span></div>
       <div class="phase">Запуск</div>
